@@ -309,6 +309,14 @@ footer {
   margin-bottom: 0.5rem;
 }
 
+/* Any figure placed directly in a project page flows in rows of small thumbnails */
+.project-detail figure {
+  display: inline-block;
+  width: 180px;
+  margin: 0 1rem 1.5rem 0;
+  vertical-align: top;
+}
+
 /* Image Grid for Screenshots / CAD Photos */
 .image-grid {
   display: grid;
@@ -318,10 +326,15 @@ footer {
 }
 
 .image-grid figure {
+  display: block;
+  width: auto;
   margin: 0;
 }
 
-.image-grid img {
+/* One uniform size for every image on a project page, wrapped or not */
+.image-grid img,
+.project-detail img {
+  display: block;
   width: 180px;
   height: 135px;
   max-width: 100%;
